@@ -27,7 +27,7 @@
 
 ### Claude のデプロイを探す
 
-1. 左側のナビゲーションで **Build**、続いて **Models** を選びます。
+1. 左側のナビゲーションで **Create**の中にある **Models** を選びます。
 2. **Deployments** タブを開きます。Claude Sonnet のデプロイ（名前は `.env` の `FOUNDRY_MODEL_DEPLOYMENT` と一致します）と、Claude Haiku のデプロイが表示されます。このラボではその 2 つを使います。プロジェクトには、ほかの Claude モデルが表示される場合もあります。
 
 ![Deployments タブ](../images/02-deployments.png)
@@ -44,7 +44,7 @@ You are the order assistant for Sparkles Cupcakes, a small cupcake shop.
 
 続いて、チャット欄で `It's my kid's birthday and they're eight. What should I order?` （子どもが 8 歳の誕生日を迎えます。何を注文すればよいですか？）と尋ねます。
 
-たった 1 文で、お店のアシスタントができました。例も書式のルールも、「丁寧に」といった指示も不要です。次に書くコードでも、同じフィールドを `instructions` と呼びます。
+たった 1 文で、お店のアシスタントができました。例も書式のルールも、「丁寧に」といった指示も不要です。変更時にコードを書くフィールドは **instructions** と呼びます。
 
 ### 何に答えられないかを確認する
 

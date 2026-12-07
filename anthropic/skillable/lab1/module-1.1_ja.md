@@ -14,7 +14,7 @@ FOUNDRY_API_KEY="<key>"
 FOUNDRY_MODEL_DEPLOYMENT="claude-sonnet-5-5"
 ```
 
-講師が入力済みの場合は変更しないでください。未入力の場合は、 **Endpoint** 、 **Key** 、デプロイの **Name** をコピーします。
+入力済みの場合は変更しないでください。未入力の場合は、 **Endpoint** 、 **Key** 、デプロイの **Name** をコピーします。
 
 注意点が 1 つあります。ポータルではエンドポイントの末尾に `/v1/messages` が表示されますが、ここに設定する値は `/anthropic` までです。API 呼び出し時にクライアントが `/v1/messages` を追加するため、そのまま設定すると `/anthropic/v1/messages/v1/messages` が呼び出され、404 エラーになります。
 
